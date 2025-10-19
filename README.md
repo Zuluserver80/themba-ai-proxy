@@ -1,4 +1,4 @@
-# Sauni Chatbot Proxy (Render-ready)
+# Themba Chatbot Proxy (Render-ready)
 
 This repository contains a small Node.js proxy that forwards chat messages from your website to OpenAI's Chat API using the **gpt-4o-mini** model. It's ready to be deployed on Render.
 
